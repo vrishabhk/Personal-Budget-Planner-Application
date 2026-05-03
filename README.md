@@ -1,5 +1,4 @@
-# 🍽️ Profit Plate (Initial Submission)
-
+# 🍽️ Profit Plate
 ## 🚀 Overview
 Welcome to **Business Cost Planner & Advisor**, the ultimate financial management platform tailored for **restaurant owners**. Our platform enables restaurateurs to seamlessly track their **income, expenses, profits, and losses** with real-time insights and **data-driven decision-making** tools. Say goodbye to traditional auditing hassles and hello to **effortless financial management**!
 
